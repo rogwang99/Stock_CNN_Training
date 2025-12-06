@@ -1,0 +1,12 @@
+source:
+
+symbol:
+ - 0050.TW
+
+start: 2010-01-01
+
+end: 2020-12-31
+
+functions:
+  - MA
+  - MACD
